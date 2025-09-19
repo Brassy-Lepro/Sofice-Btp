@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOFICE BTP - Bâtiment et Travaux Publics</title>
+  <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}" />
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> -->
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="{{url_for('static', filename='img/logo.png')}}" alt="SOFICE BTP" />
+      <link rel="shortcut icon" href="{{url_for('static', filename='favicon.ico')}}">
+      <h1>SOFICE BTP</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="accueil" class="hero">
+    <div class="hero-content">
+      <h2 class="typewriter">Experts en construction, carrelage, plomberie, électricité et plus</h2>
+      <p>Votre partenaire de confiance dans tous les domaines du bâtiment</p>
+      <a href="#contact" class="cta-button">Demander un devis</a>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <h2 class="section-title">Nos Services</h2>
+    <div class="cards" id="services-container">
+      <!-- Les services seront chargés dynamiquement par JavaScript -->
+    </div>
+  </section>
+
+  <section id="realisations" class="realisations">
+    <h2 class="section-title">Nos Réalisations</h2>
+    <div id="animate_one" class="animation-container">
+      <!-- Les images animées seront chargées ici -->
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2 class="section-title">À propos de SOFICE BTP</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>SOFICE BTP est une entreprise spécialisée dans tous les domaines du bâtiment. Forte de plusieurs années d'expérience, nous mettons notre expertise au service de vos projets, avec rigueur, qualité et professionnalisme.</p>
+        <p>Notre entreprise allie savoir-faire traditionnel et innovations techniques pour répondre aux exigences de nos clients, qu'il s'agisse de particuliers, de professionnels ou de collectivités.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <h3 class="counter" data-target="150">0</h3>
+          <p>Projets réalisés</p>
+        </div>
+        <div class="stat">
+          <h3 class="counter" data-target="50">0</h3>
+          <p>Clients satisfaits</p>
+        </div>
+        <div class="stat">
+          <h3 class="counter" data-target="15">0</h3>
+          <p>Années d'expérience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contactez-nous</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Votre nom" required />
+      <input type="email" placeholder="Votre email" required />
+      <input type="tel" placeholder="Votre téléphone" />
+      <textarea placeholder="Votre message" rows="5" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+    <div class="contact-info">
+      <p><i class="fas fa-phone"></i> +237 659880979</p>
+      <p><i class="fas fa-envelope"></i> contact@sofice-btp.fr</p>
+      <p><i class="fas fa-map-marker-alt"></i> 123 Avenue de la Construction, 75000 Paris</p>
+      <a class="whatsapp" href="https://wa.me/33123456789?text=Bonjour%20SOFICE%20BTP" target="_blank">
+        <i class="fab fa-whatsapp"></i> Nous contacter sur WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SOFICE BTP. Tous droits réservés.</p>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </footer>
+
+  <script src="{{url_for('static', filename='js/script.js')}}"></script>
+</body>
+</html>

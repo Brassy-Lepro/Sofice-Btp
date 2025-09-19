@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOFICE BTP</title>
+  <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="{{url_for('static', filename='img/logo.png')}}" alt="SOFICE BTP" />
+      <h1>SOFICE BTP</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Experts en construction, carrelage, plomberie, électricité et plus</h2>
+    <p>Votre partenaire de confiance dans tous les domaines du bâtiment</p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Nos Services</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="img" id="animate_one">
+        <img src="construction.jpg" alt="Construction" />
+        </div>
+        <h3>Construction neuve</h3>
+        <p>Réalisation de bâtiments solides et durables.</p>
+        <div class="navigation"> <h1 class="point">Maison</h1></div>
+
+
+      </div>
+      <div class="card">
+        <div class="img">
+        <img src="construction.jpg" alt="Construction" />
+        </div>
+        <h3>Renovation</h3>
+        <p>Réhabilitation de Bâtiments existant</p>
+      </div>
+      <div class="card">
+        <div class="img">
+        <img src="plan.jpg" alt="plan" />
+        </div>
+        <h3>Gros Oeuvre</h3>
+        <p>Fondation , Murs porteurs , charpente, dalle ...</p>
+      </div>
+      <div class="card">
+        <img src="electricite.jpg" alt="Électricité" />
+        <h3>Second Oeuvre</h3>
+        <p><ul>
+          <li>Electricité</li>
+          <li>Plomberie</li>
+          <li>Carrelage</li>
+          <li>Plâterie / Peinture </li>
+          <li>Chauffage / Interphone </li>
+        </ul></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>À propos de SOFICE BTP</h2>
+    <p>
+      SOFICE BTP est une entreprise spécialisée dans tous les domaines du bâtiment. Nous mettons notre expertise au service de vos projets, avec rigueur, qualité et professionnalisme.
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contactez-nous</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Votre nom" required />
+      <input type="email" placeholder="Votre email" required />
+      <textarea placeholder="Votre message" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+    <a class="whatsapp" href="https://wa.me/1234567890?text=Bonjour%20SOFICE%20BTP" target="_blank">📱 WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SOFICE BTP. Tous droits réservés.</p>
+  </footer>
+
+  <script src="{{url_for('static', filename='js/script.js')}}"></script>
+</body>
+</html>
